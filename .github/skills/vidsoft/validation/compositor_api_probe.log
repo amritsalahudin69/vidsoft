@@ -1,0 +1,28 @@
+SCENE_NODE_TREE: False
+SCENE_USE_NODES: True
+SCENE_COMPOSITING_NODE_GROUP: True
+COMPOSITOR_NODE_TYPES: ['CompositorNode', 'CompositorNodeAlphaOver', 'CompositorNodeAntiAliasing', 'CompositorNodeBilateralblur', 'CompositorNodeBlankImage', 'CompositorNodeBlur', 'CompositorNodeBokehBlur', 'CompositorNodeBokehImage', 'CompositorNodeBoxMask', 'CompositorNodeBrightContrast', 'CompositorNodeChannelMatte', 'CompositorNodeChromaMatte', 'CompositorNodeColorBalance', 'CompositorNodeColorCorrection', 'CompositorNodeColorMatte', 'CompositorNodeColorSpill', 'CompositorNodeCombineColor', 'CompositorNodeConvertColorSpace', 'CompositorNodeConvertToDisplay', 'CompositorNodeConvolve', 'CompositorNodeCornerPin', 'CompositorNodeCrop', 'CompositorNodeCryptomatte', 'CompositorNodeCryptomatteV2', 'CompositorNodeCurveRGB', 'CompositorNodeCustomGroup', 'CompositorNodeDBlur', 'CompositorNodeDefocus', 'CompositorNodeDenoise', 'CompositorNodeDespeckle', 'CompositorNodeDiffMatte', 'CompositorNodeDilateErode', 'CompositorNodeDisplace', 'CompositorNodeDistanceMatte', 'CompositorNodeDoubleEdgeMask', 'CompositorNodeEllipseMask', 'CompositorNodeExposure', 'CompositorNodeFilter', 'CompositorNodeFlip', 'CompositorNodeGamma', 'CompositorNodeGlare', 'CompositorNodeGroup', 'CompositorNodeHueCorrect', 'CompositorNodeHueSat', 'CompositorNodeIDMask', 'CompositorNodeImage', 'CompositorNodeImageCoordinates', 'CompositorNodeImageInfo', 'CompositorNodeInpaint', 'CompositorNodeInvert', 'CompositorNodeKeying', 'CompositorNodeKeyingScreen', 'CompositorNodeKuwahara', 'CompositorNodeLensdist', 'CompositorNodeLevels', 'CompositorNodeLumaMatte', 'CompositorNodeMapUV', 'CompositorNodeMask', 'CompositorNodeMaskToSDF', 'CompositorNodeMovieClip', 'CompositorNodeMovieDistortion', 'CompositorNodeNormal', 'CompositorNodeNormalize', 'CompositorNodeOutputFile', 'CompositorNodePixelate', 'CompositorNodePlaneTrackDeform', 'CompositorNodePosterize', 'CompositorNodePremulKey', 'CompositorNodeRGB', 'CompositorNodeRGBToBW', 'CompositorNodeRLayers', 'CompositorNodeRelativeToPixel', 'CompositorNodeRotate', 'CompositorNodeScale', 'CompositorNodeSceneTime', 'CompositorNodeSeparateColor', 'CompositorNodeSequencerStripInfo', 'CompositorNodeSetAlpha', 'CompositorNodeSplit', 'CompositorNodeStabilize', 'CompositorNodeStringToImage', 'CompositorNodeSwitch', 'CompositorNodeSwitchView', 'CompositorNodeTime', 'CompositorNodeTonemap', 'CompositorNodeTrackPos', 'CompositorNodeTransform', 'CompositorNodeTranslate', 'CompositorNodeTree', 'CompositorNodeVecBlur', 'CompositorNodeViewer', 'CompositorNodeZcombine']
+GROUP_OUTPUT_NODE: True
+COMPOSITOR_NODE_TREE: CompositorNodeTree
+NODE_TYPE: CompositorNodeRLayers AVAILABLE: CompositorNodeRLayers
+  INPUTS: []
+  OUTPUTS: [('Image', 'NodeSocketColor'), ('Alpha', 'NodeSocketFloat')]
+NODE_TYPE: CompositorNodeSetAlpha AVAILABLE: CompositorNodeSetAlpha
+  INPUTS: [('Image', 'NodeSocketColor'), ('Alpha', 'NodeSocketFloat'), ('Type', 'NodeSocketMenu')]
+  OUTPUTS: [('Image', 'NodeSocketColor')]
+  INPUT_VALUE: Type 'Apply Mask'
+NODE_TYPE: CompositorNodeAlphaOver AVAILABLE: CompositorNodeAlphaOver
+  INPUTS: [('Background', 'NodeSocketColor'), ('Foreground', 'NodeSocketColor'), ('Factor', 'NodeSocketFloatFactor'), ('Type', 'NodeSocketMenu'), ('Straight Alpha', 'NodeSocketBool')]
+  OUTPUTS: [('Image', 'NodeSocketColor')]
+  INPUT_VALUE: Factor 1.0
+  INPUT_VALUE: Type 'Over'
+  INPUT_VALUE: Straight Alpha False
+NODE_TYPE: CompositorNodeRGB AVAILABLE: CompositorNodeRGB
+  INPUTS: []
+  OUTPUTS: [('Color', 'NodeSocketColor')]
+NODE_TYPE: NodeGroupOutput AVAILABLE: NodeGroupOutput
+  INPUTS: [('Image', 'NodeSocketColor'), ('', 'NodeSocketVirtual')]
+  OUTPUTS: []
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit

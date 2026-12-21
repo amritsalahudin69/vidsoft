@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\project\risetvideo\validation\ve8\copilot\VE8_2_Compatibility_Candidate\subskills\vidsoft-blender\render_motion.py", line 27, in <module>
+    river_metrics=build(recipe,timing,effects,linear)
+  File "C:\Users\HP\Documents\project\risetvideo\validation\ve8\copilot\VE8_2_Compatibility_Candidate\subskills\vidsoft-blender\river_native.py", line 73, in build
+    linear(mat.node_tree)
+    ~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Documents\project\risetvideo\validation\ve8\copilot\VE8_2_Compatibility_Candidate\subskills\vidsoft-blender\render_motion.py", line 22, in linear
+    for fc in a.action.fcurves:
+              ^^^^^^^^^^^^^^^^
+AttributeError: 'Action' object has no attribute 'fcurves'
+
+Error: script failed, file: 'C:\Users\HP\Documents\project\risetvideo\validation\ve8\copilot\VE8_2_Compatibility_Candidate\subskills\vidsoft-blender\render_motion.py', exiting.
+Blender 5.2.2 LTS (hash d13f752e3b9c built 2026-09-15 01:37:04)
+
+Blender quit

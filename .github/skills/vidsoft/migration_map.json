@@ -1,0 +1,99 @@
+{
+  "byte_preserved": [
+    {
+      "source": "ve2/vidsoft/runtime/__init__.py",
+      "target": "runtime/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modified": false
+    },
+    {
+      "source": "ve2/vidsoft/runtime/optics_reference.py",
+      "target": "runtime/optics_reference.py",
+      "sha256": "78278d01bfe229be7ba3c3452dc47b32f1a52d01247ce3349a668cd93e4f14de",
+      "modified": false
+    },
+    {
+      "source": "ve2/vidsoft/runtime/preflight.py",
+      "target": "runtime/preflight.py",
+      "sha256": "2396f73823700cc255486b6b00caa4ea7fe098cd301b3924572182c0de1d45a2",
+      "modified": false
+    },
+    {
+      "source": "ve2/vidsoft/runtime/video.py",
+      "target": "runtime/video.py",
+      "sha256": "bcabf15938ea7fd0720b0cd1d45e7b129a604ed190db0a20f5fe671fa89baac4",
+      "modified": false
+    },
+    {
+      "source": "ve33_work/native/__init__.py",
+      "target": "subskills/vidsoft-blender/native/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modified": false
+    },
+    {
+      "source": "ve33_work/native/architecture.py",
+      "target": "subskills/vidsoft-blender/native/architecture.py",
+      "sha256": "6b5fed10db4a8f0b4717979ea75746e9c95e649cf3756fbd22f0e9b7bd314cce",
+      "modified": false
+    },
+    {
+      "source": "ve33_work/native/geometry.py",
+      "target": "subskills/vidsoft-blender/native/geometry.py",
+      "sha256": "2103f380067a3e206c17570ba36c39f6a79cb85282791e3f1be2914f8df50fc6",
+      "modified": false
+    },
+    {
+      "source": "ve33_work/native/landscape.py",
+      "target": "subskills/vidsoft-blender/native/landscape.py",
+      "sha256": "5822151a2b6bf9c24eb4c3d3ad10a159b494520025c42a0aa71e6a9f3a324dda",
+      "modified": false
+    },
+    {
+      "source": "ve33_work/native/lighting.py",
+      "target": "subskills/vidsoft-blender/native/lighting.py",
+      "sha256": "8323e009055786ae075c61827d2e32c70580d2e3a582d01807c3ce1968e6dd45",
+      "modified": false
+    },
+    {
+      "source": "ve33_work/native/materials.py",
+      "target": "subskills/vidsoft-blender/native/materials.py",
+      "sha256": "e7d52aee82563a5ca85f3417a3b1e606f2f828ae3869b123e0029dac0e99ead1",
+      "modified": false
+    },
+    {
+      "source": "ve33_work/native/vegetation.py",
+      "target": "subskills/vidsoft-blender/native/vegetation.py",
+      "sha256": "f4e58f75b2c3feb8175f03d9852d1872aadbd45c4484fe3e8d949923a852c7e2",
+      "modified": false
+    },
+    {
+      "source": "ve33_work/render_scene.py",
+      "target": "subskills/vidsoft-blender/render_scene.py",
+      "sha256": "786aa3805675f79a943ec7318b135c25ea471d13ff4e263ad387e46d0f5cdf04",
+      "modified": false
+    },
+    {
+      "source": "ve33_work/spec.py",
+      "target": "subskills/vidsoft-blender/spec.py",
+      "sha256": "7ef6cd52ed12a414f3de5b948236588b50094a0f85d5df4d08e0ecedbd5fd809",
+      "modified": false
+    }
+  ],
+  "baseline_archives_verified": {
+    "VIDSOFT_VE32_Aesthetic_Hardening_Proof.zip": "fe045db1fe6482858c9e6dedf0ed1b896913512f0d66aaf08b28e5a8f4f0478c",
+    "VIDSOFT_VE33_Reusable_Environment_Proof.zip": "c0f5020fee5127c80cab764948fd974d18ca1d4537d564fe0406bc173567b9cd"
+  },
+  "new": [
+    "core/routing.py",
+    "core/execute.py",
+    "core/providers.json",
+    "subskills/vidsoft-blender/provider.py",
+    "subskills/vidsoft-blender/route_recipe.py",
+    "parent and child skill docs",
+    "contracts/backend.md"
+  ],
+  "not_created": [
+    "vidsoft-compositor",
+    "vidsoft-procedural"
+  ]
+}

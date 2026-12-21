@@ -1,0 +1,21 @@
+{
+  "engine": "CYCLES",
+  "renderer": "5.2.2 LTS",
+  "rendered": true,
+  "dimensions": [
+    384,
+    288
+  ],
+  "fps": 12,
+  "frames": 2,
+  "external_image_sources": [],
+  "effects": [
+    "rainfall"
+  ],
+  "animated_targets": {
+    "rainfall_objects": 280,
+    "lifecycle": "staggered_faded_recycle"
+  },
+  "source_frames": 2,
+  "visual_acceptance": "PENDING"
+}

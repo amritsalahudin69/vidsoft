@@ -1,0 +1,17 @@
+{
+  "engine": "vidsoft",
+  "version": "0.2.0-ve2",
+  "status": "CANDIDATE_CONTRACT_ONLY_PLUS_EXISTING_ADAPTER",
+  "capabilities": {
+    "optical_trademark": {"state": "bundled_tested", "entrypoint": "runtime.video:optical_frame", "scope": "RGB input, fixed pixel pitch, preserved dimensions"},
+    "smooth_passthrough": {"state": "bundled_tested", "entrypoint": "runtime.video:optical_frame", "scope": "RGB input"},
+    "continuous_mp4": {"state": "bundled_tested", "entrypoint": "runtime.video:encode", "scope": "ordered RGB PNG input; video only"},
+    "native_environment": {"state": "unimplemented", "next": "VE3"},
+    "environment_dynamics": {"state": "unimplemented", "next": "VE4; bounded initial snowfall proof VE3"},
+    "character_motion": {"state": "external_required", "next": "VE5"},
+    "shared_spatial_runtime": {"state": "external_required", "next": "VE5"},
+    "production_orchestration": {"state": "external_required", "next": "VE6"},
+    "camera_timeline": {"state": "external_required", "next": "VE6; owner must be declared earlier where needed"},
+    "audio_subtitle_mux": {"state": "external_required", "next": "VE7"}
+  }
+}

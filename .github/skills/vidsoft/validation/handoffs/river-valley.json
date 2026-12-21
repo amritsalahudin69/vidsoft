@@ -1,0 +1,130 @@
+{
+  "schema": "vidsoft.tsavskill_visual.v2",
+  "id": "river-valley-frame",
+  "revision": "VE8-1",
+  "authority": "VE7_DEMO",
+  "binding": {
+    "engine": "vidsoft",
+    "roles": [
+      "environment",
+      "visual_rendering"
+    ],
+    "timeline_owner": "scene-production",
+    "camera_owner": "scene-production",
+    "lifecycle_owner": "scene-production"
+  },
+  "scene": {
+    "environment": {
+      "terrain": "river",
+      "season": "summer",
+      "time": "afternoon",
+      "seed": 260822,
+      "components": [
+        {
+          "kind": "cottage",
+          "xy": [
+            -7,
+            6
+          ],
+          "dimensions": [
+            4.6,
+            4,
+            3.1,
+            1.6
+          ],
+          "yaw": -8
+        },
+        {
+          "kind": "cottage",
+          "xy": [
+            11,
+            17
+          ],
+          "dimensions": [
+            4.2,
+            3.8,
+            2.8,
+            1.4
+          ],
+          "yaw": 6
+        },
+        {
+          "kind": "oak",
+          "xy": [
+            -10,
+            -3
+          ],
+          "height": 5.8
+        },
+        {
+          "kind": "oak",
+          "xy": [
+            13,
+            7
+          ],
+          "height": 5.4
+        },
+        {
+          "kind": "fir",
+          "xy": [
+            -10,
+            20
+          ],
+          "height": 6
+        },
+        {
+          "kind": "fir",
+          "xy": [
+            10,
+            23
+          ],
+          "height": 6
+        }
+      ]
+    },
+    "camera": {
+      "position": [
+        7,
+        -23,
+        10
+      ],
+      "target": [
+        0,
+        10,
+        2.5
+      ],
+      "lens": 32
+    },
+    "characters": [],
+    "audio": false,
+    "subtitles": false,
+    "interactive_camera": false,
+    "water": "flowing",
+    "lighting": "static",
+    "weather": "clear"
+  },
+  "delivery": {
+    "artifact": "video",
+    "size": [
+      384,
+      288
+    ],
+    "optical_mode": "trademark",
+    "pitch": 3,
+    "fps": 12,
+    "frames": 2
+  },
+  "required_capabilities": [
+    "native_environment",
+    "native_editable_source",
+    "no_external_raster",
+    "optical_trademark",
+    "continuous_mp4"
+  ],
+  "source": {
+    "document_sha256": "1c83209411120e7e18da25bb18a3b3a3dfd958968071cf1f420a90d8178ac4c1",
+    "shot_id": "river-valley-frame",
+    "start_frame": 0,
+    "end_frame_exclusive": 2
+  }
+}

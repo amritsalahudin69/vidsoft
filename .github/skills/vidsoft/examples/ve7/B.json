@@ -1,0 +1,145 @@
+{
+  "schema": "vidsoft.tsavskill_visual.v2",
+  "id": "B",
+  "revision": "demo-1",
+  "authority": "VE7_DEMO",
+  "binding": {
+    "engine": "vidsoft",
+    "roles": [
+      "environment",
+      "visual_rendering"
+    ],
+    "timeline_owner": "scene-production",
+    "camera_owner": "scene-production",
+    "lifecycle_owner": "scene-production"
+  },
+  "scene": {
+    "environment": {
+      "terrain": "coast",
+      "season": "winter",
+      "time": "golden_hour",
+      "seed": 174,
+      "components": [
+        {
+          "kind": "lighthouse",
+          "xy": [
+            0,
+            13
+          ],
+          "height": 12
+        },
+        {
+          "kind": "cottage",
+          "xy": [
+            -7,
+            7
+          ],
+          "dimensions": [
+            6,
+            4.8,
+            3.4,
+            1.7
+          ],
+          "yaw": -12
+        },
+        {
+          "kind": "cottage",
+          "xy": [
+            -9,
+            16
+          ],
+          "dimensions": [
+            5.5,
+            4.2,
+            3.1,
+            1.8
+          ],
+          "yaw": 13
+        },
+        {
+          "kind": "oak",
+          "xy": [
+            -11,
+            -1
+          ],
+          "height": 7
+        },
+        {
+          "kind": "oak",
+          "xy": [
+            -8,
+            1
+          ],
+          "height": 5.1
+        },
+        {
+          "kind": "oak",
+          "xy": [
+            -12,
+            12
+          ],
+          "height": 6.3
+        },
+        {
+          "kind": "oak",
+          "xy": [
+            -5,
+            21
+          ],
+          "height": 5.6
+        },
+        {
+          "kind": "rock",
+          "xy": [
+            0,
+            -10
+          ]
+        }
+      ]
+    },
+    "camera": {
+      "position": [
+        7,
+        -24,
+        8
+      ],
+      "target": [
+        -2,
+        11,
+        5.6
+      ],
+      "lens": 37
+    },
+    "characters": [],
+    "audio": false,
+    "subtitles": false,
+    "interactive_camera": false,
+    "water": "still",
+    "lighting": "static",
+    "weather": "auto"
+  },
+  "delivery": {
+    "artifact": "video",
+    "size": [
+      270,
+      480
+    ],
+    "optical_mode": "trademark",
+    "pitch": 3,
+    "fps": 12,
+    "frames": 30
+  },
+  "required_capabilities": [
+    "native_environment",
+    "native_editable_source",
+    "no_external_raster",
+    "optical_trademark",
+    "continuous_mp4"
+  ],
+  "source": {
+    "document_sha256": "69d29c2e3e8313922a579f3f61a2618f54a3892d4f90db40702d3724412f7f8d",
+    "shot_id": "B",
+    "start_frame": 30,
+    "end_frame_exclusive": 60
+  }
+}
