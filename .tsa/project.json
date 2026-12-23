@@ -3,8 +3,8 @@
   "project_id": "fa4c4f0e-0ecc-468d-904a-e5ebc274ecee",
   "repository_path": "C:\\Users\\HWI-ADMIN\\Documents\\amritsalahudin\\hehehe\\vidsoft",
   "created_at": "2026-12-16T03:18:52+00:00",
-  "current_session_id": null,
-  "revision": 13,
+  "current_session_id": "698e6423-9767-4af4-af9d-7d32898147ad",
+  "revision": 49,
   "sessions": [
     {
       "session_id": "705be131-e1a6-423a-9b53-ba42417cd2f4",
@@ -15,6 +15,94 @@
       "closed_at": "2026-12-21T02:47:05+00:00",
       "task_ids": [
         "b7778d2b-695e-4d9b-8936-91678463e889"
+      ]
+    },
+    {
+      "session_id": "8aed3205-821b-46df-aaa6-200f91c1b725",
+      "title": "VIDSOFT PEO-03 Incremental Render & Resume",
+      "status": "closed",
+      "created_at": "2026-12-23T02:26:01+00:00",
+      "updated_at": "2026-12-23T03:22:47+00:00",
+      "closed_at": "2026-12-23T03:22:47+00:00",
+      "task_ids": [
+        "aa399232-2a37-444f-be7c-179c8ced8ac4"
+      ]
+    },
+    {
+      "session_id": "81982ef8-0a7e-43a6-8fb8-7f74e73df2e6",
+      "title": "VIDSOFT PEO-04 Benchmark & Independent Validation",
+      "status": "closed",
+      "created_at": "2026-12-23T03:29:23+00:00",
+      "updated_at": "2026-12-23T03:38:40+00:00",
+      "closed_at": "2026-12-23T03:38:40+00:00",
+      "task_ids": [
+        "4a288432-a6d2-47b3-ae77-6f61a6210a22"
+      ]
+    },
+    {
+      "session_id": "85fa87a6-d30c-430e-84e8-559af56d84b5",
+      "title": "VIDSOFT PEO-05 Stable Release & Cleanup",
+      "status": "closed",
+      "created_at": "2026-12-23T03:45:14+00:00",
+      "updated_at": "2026-12-23T03:51:36+00:00",
+      "closed_at": "2026-12-23T03:51:36+00:00",
+      "task_ids": [
+        "ff22f6cc-d304-40ad-961d-96a00e3b5109"
+      ]
+    },
+    {
+      "session_id": "82d73fb3-8b0c-4326-a091-a2031d6af6c4",
+      "title": "VIDSOFT v1.1.0 GitHub Publication",
+      "status": "closed",
+      "created_at": "2026-12-23T03:56:10+00:00",
+      "updated_at": "2026-12-23T04:07:54+00:00",
+      "closed_at": "2026-12-23T04:07:54+00:00",
+      "task_ids": [
+        "c3cbd65c-57d0-45d9-b133-edf14b1f85bd"
+      ]
+    },
+    {
+      "session_id": "be5742f8-098a-4d14-85aa-3d4d6fcbd2df",
+      "title": "VIDSOFT SR-01 Native Core Recovery",
+      "status": "closed",
+      "created_at": "2026-12-23T06:52:28+00:00",
+      "updated_at": "2026-12-23T07:06:10+00:00",
+      "closed_at": "2026-12-23T07:06:10+00:00",
+      "task_ids": [
+        "vidsoft-sr01-native-core-recovery"
+      ]
+    },
+    {
+      "session_id": "eca85be2-2c8a-469e-a294-03ab76bf06cf",
+      "title": "VIDSOFT SR-02 Historical Core Recovery",
+      "status": "closed",
+      "created_at": "2026-12-23T07:17:42+00:00",
+      "updated_at": "2026-12-23T07:21:00+00:00",
+      "closed_at": "2026-12-23T07:21:00+00:00",
+      "task_ids": [
+        "vidsoft-sr02-historical-core-recovery"
+      ]
+    },
+    {
+      "session_id": "4b3f15de-5a46-4cc3-92fa-86a9f6b8e84c",
+      "title": "VIDSOFT SR-03 Independent Native Provider",
+      "status": "closed",
+      "created_at": "2026-12-23T07:31:32+00:00",
+      "updated_at": "2026-12-23T07:47:29+00:00",
+      "closed_at": "2026-12-23T07:47:29+00:00",
+      "task_ids": [
+        "vidsoft-sr03-independent-native-provider"
+      ]
+    },
+    {
+      "session_id": "698e6423-9767-4af4-af9d-7d32898147ad",
+      "title": "VIDSOFT SR-03B Native Visual Fidelity Restoration",
+      "status": "open",
+      "created_at": "2026-12-23T08:22:23+00:00",
+      "updated_at": "2026-12-23T08:23:12+00:00",
+      "closed_at": null,
+      "task_ids": [
+        "vidsoft-sr03b-native-visual-fidelity"
       ]
     }
   ],
@@ -73,6 +161,441 @@
           "revision": 4,
           "status": "done",
           "timestamp": "2026-12-21T02:47:04+00:00",
+          "summary": "Task updated"
+        }
+      ]
+    },
+    {
+      "task_id": "aa399232-2a37-444f-be7c-179c8ced8ac4",
+      "project_id": "fa4c4f0e-0ecc-468d-904a-e5ebc274ecee",
+      "title": "VIDSOFT PEO-03 Incremental Render & Resume",
+      "goal": "Extend PEO-02 candidate scene reuse to deterministic motion frame caching, range rendering, resume and optical delivery in isolated candidates/peo03; preserve PEO-02 and Stable.",
+      "status": "done",
+      "responsible_session_id": "8aed3205-821b-46df-aaa6-200f91c1b725",
+      "acceptance_criteria": [
+        "PEO-02 and canonical Stable remain unchanged",
+        "Compatible motion reuse avoids geometry reconstruction",
+        "Frame receipts verify cache integrity and support deterministic partial resume",
+        "Complete sequence passes existing optical/FFmpeg delivery validation",
+        "Bounded runtime proof and TSA_VIDSOFT_PEO03_INCREMENTAL_REPORT.md are produced; stop before PEO-04"
+      ],
+      "changed_files": [
+        "candidates/peo03/vidsoft/core/incremental_motion.py",
+        "candidates/peo03/vidsoft/core/execute_motion.py",
+        "candidates/peo03/vidsoft/subskills/vidsoft-blender/provider_motion.py",
+        "candidates/peo03/vidsoft/subskills/vidsoft-blender/render_motion_reuse.py",
+        "candidates/peo03/vidsoft/tests/test_incremental_motion.py",
+        "TSA_VIDSOFT_PEO03_INCREMENTAL_REPORT.md"
+      ],
+      "validation_evidence": [
+        "161 candidate regressions passed",
+        "Native 6-frame partial/resume and uninterrupted proofs passed on Blender 5.2.0 LTS",
+        "Two cache hits reused frames 2-3; corrupt frame 1 and frames 4-6 rerendered",
+        "All resumed and uninterrupted raw frames matched pixel-for-pixel",
+        "FFprobe verified both 128x128 H264 MP4 outputs with 6 frames at 12 FPS",
+        "git diff --check passed; PEO-02 and canonical Stable unchanged"
+      ],
+      "decisions": [
+        "Keep PEO-02 core identity and Stable source files unchanged; build additive motion lifecycle in the isolated PEO-03 candidate and delegate final delivery to existing core.video_delivery/runtime.video."
+      ],
+      "blockers": [],
+      "created_at": "2026-12-23T02:26:07+00:00",
+      "updated_at": "2026-12-23T03:22:31+00:00",
+      "revision": 3,
+      "history": [
+        {
+          "revision": 1,
+          "status": "todo",
+          "timestamp": "2026-12-23T02:26:07+00:00",
+          "summary": "Task created"
+        },
+        {
+          "revision": 2,
+          "status": "in_progress",
+          "timestamp": "2026-12-23T02:27:28+00:00",
+          "summary": "Task updated"
+        },
+        {
+          "revision": 3,
+          "status": "done",
+          "timestamp": "2026-12-23T03:22:31+00:00",
+          "summary": "Task updated"
+        }
+      ]
+    },
+    {
+      "task_id": "4a288432-a6d2-47b3-ae77-6f61a6210a22",
+      "project_id": "fa4c4f0e-0ecc-468d-904a-e5ebc274ecee",
+      "title": "VIDSOFT PEO-04 Benchmark & Independent Validation",
+      "goal": "Package and independently validate the PEO-03 VIDSOFT candidate, benchmark equivalent bounded workloads, preserve Stable and PEO-02/03, and produce checksumed candidate ZIP and validation report.",
+      "status": "done",
+      "responsible_session_id": "81982ef8-0a7e-43a6-8fb8-7f74e73df2e6",
+      "acceptance_criteria": [
+        "Clean project-local candidate package excludes temporary experiments and duplicate evidence",
+        "Blender 5.2.2 discovery is actual; unavailable is NOT_TESTED",
+        "Equivalent 128x128 6-frame workloads measure construction, reuse, partial/resume and exact repeat",
+        "Independent workspace demonstrates native discovery and reusable motion/MP4 delivery",
+        "Candidate ZIP SHA-256 and TSA_VIDSOFT_PEO04_VALIDATION_REPORT.md are produced; stop before PEO-05"
+      ],
+      "changed_files": [
+        "candidates/peo04/vidsoft/SKILL.md",
+        "candidates/peo04/VIDSOFT_PEO04_Candidate.zip",
+        "TSA_VIDSOFT_PEO04_VALIDATION_REPORT.md"
+      ],
+      "validation_evidence": [
+        "161 candidate regressions passed",
+        "Blender 5.2.2 unavailable; Blender 5.2.0 LTS tested",
+        "Full 46.932s, reuse 33.818s, partial 23.633s, resume 21.831s, exact repeat 1.943s",
+        "Exact repeat 6/6 cache hits and zero Blender render processes",
+        "All PEO-04 benchmark raw frame sets matched pixel-for-pixel",
+        "Independent fresh-agent discovery, suite, partial/resume/repeat and MP4 validation passed",
+        "Candidate ZIP 155 extracted files; SHA-256 62ec2e5933f816afcbe36c4d098857d0cd4ed6148c0083914b74061671d01cf5",
+        "git diff --check passed; Stable, PEO-02 and PEO-03 source unchanged"
+      ],
+      "decisions": [],
+      "blockers": [],
+      "created_at": "2026-12-23T03:29:31+00:00",
+      "updated_at": "2026-12-23T03:38:33+00:00",
+      "revision": 2,
+      "history": [
+        {
+          "revision": 1,
+          "status": "todo",
+          "timestamp": "2026-12-23T03:29:31+00:00",
+          "summary": "Task created"
+        },
+        {
+          "revision": 2,
+          "status": "done",
+          "timestamp": "2026-12-23T03:38:33+00:00",
+          "summary": "Task updated"
+        }
+      ]
+    },
+    {
+      "task_id": "ff22f6cc-d304-40ad-961d-96a00e3b5109",
+      "project_id": "fa4c4f0e-0ecc-468d-904a-e5ebc274ecee",
+      "title": "VIDSOFT PEO-05 Stable Release & Cleanup",
+      "goal": "Promote the accepted PEO-04 candidate into VIDSOFT 1.1.0 Stable without new features, preserve v1.0.0 rollback, create backup and portable release ZIP, and clean development artifacts.",
+      "status": "done",
+      "responsible_session_id": "85fa87a6-d30c-430e-84e8-559af56d84b5",
+      "acceptance_criteria": [
+        "PEO-04 ZIP SHA-256 matches 62ec2e5933f816afcbe36c4d098857d0cd4ed6148c0083914b74061671d01cf5",
+        "All accepted PEO-04 executable reuse/resume payload is reconciled without unexpected source drift",
+        "VIDSOFT v1.1.0 manifest and integrity tooling pass",
+        "External backup hash manifest passes before active artifacts are removed",
+        "VIDSOFT_v1.1.0.zip uses POSIX paths and is delivered to Downloads",
+        "No commit push merge or production rerender"
+      ],
+      "changed_files": [
+        "TSA_VIDSOFT_PEO05_STABLE_RELEASE_REPORT.md",
+        ".github/skills/vidsoft/manifest.json",
+        ".github/skills/vidsoft/scripts/check_release_integrity.py",
+        "README.md",
+        ".gitattributes"
+      ],
+      "validation_evidence": [
+        "Accepted PEO-04 ZIP SHA-256 62ec2e5933f816afcbe36c4d098857d0cd4ed6148c0083914b74061671d01cf5 verified",
+        "VIDSOFT v1.1 release integrity PASS with 154 hashed files",
+        "Windows and WSL extraction integrity PASS; Python ZIP CRC PASS; POSIX paths PASS",
+        "Native Copilot discovery found project-local vidsoft from .github/skills/vidsoft",
+        "161 regression tests PASS",
+        "Release ZIP SHA-256 146e9f83665f0449089a1e52982eb057071219e0271ee112e266bfc8ab69f605",
+        "External backup ZIP SHA-256 e0d8682499469fd3fab964318babca6499d66bd44c2a64be8de2fb7beaf3c7d5 and CRC PASS"
+      ],
+      "decisions": [
+        "Use isolated PEO-05 staging and preserve v1.0.0 canonical rollback. Promote only the accepted PEO-04 candidate payload and metadata; do not render or refactor.",
+        "Candidate-only PEO-03 implementation remains outside canonical Stable until reconciled and manifest-registered."
+      ],
+      "blockers": [
+        "Empty candidates/peo04 directory remains inaccessible due to a Windows process lock; no files remain in it"
+      ],
+      "created_at": "2026-12-23T03:45:23+00:00",
+      "updated_at": "2026-12-23T03:51:31+00:00",
+      "revision": 3,
+      "history": [
+        {
+          "revision": 1,
+          "status": "todo",
+          "timestamp": "2026-12-23T03:45:23+00:00",
+          "summary": "Task created"
+        },
+        {
+          "revision": 2,
+          "status": "in_progress",
+          "timestamp": "2026-12-23T03:45:34+00:00",
+          "summary": "Task updated"
+        },
+        {
+          "revision": 3,
+          "status": "done",
+          "timestamp": "2026-12-23T03:51:31+00:00",
+          "summary": "Task updated"
+        }
+      ]
+    },
+    {
+      "task_id": "c3cbd65c-57d0-45d9-b133-edf14b1f85bd",
+      "project_id": "fa4c4f0e-0ecc-468d-904a-e5ebc274ecee",
+      "title": "VIDSOFT v1.1.0 GitHub Publication",
+      "goal": "Publish VIDSOFT v1.1.0 Stable after staged blob manifest verification, fresh-clone portability checks, commit, main push, annotated tag and GitHub Release assets.",
+      "status": "done",
+      "responsible_session_id": "82d73fb3-8b0c-4326-a091-a2031d6af6c4",
+      "acceptance_criteria": [
+        "Release ZIP SHA-256 matches 146e9f83665f0449089a1e52982eb057071219e0271ee112e266bfc8ab69f605",
+        "All 154 manifest entries match staged Git blobs and no hidden attribute overrides exist",
+        "Windows and WSL fresh clones pass manifest integrity",
+        "Main push, annotated v1.1.0 tag and GitHub Release assets are verified",
+        "No runtime changes or development backup assets are published"
+      ],
+      "changed_files": [],
+      "validation_evidence": [
+        "Main commit f16de519a01e1eee1044e89d828b726a68ea2962 pushed to origin/main",
+        "Annotated tag v1.1.0 pushed at tag object 45a1ab78300b02be96b4195790db8c77cee63c5b",
+        "GitHub Release published at https://github.com/amritsalahudin69/vidsoft/releases/tag/v1.1.0",
+        "Published ZIP downloaded and SHA-256 matched 146e9f83665f0449089a1e52982eb057071219e0271ee112e266bfc8ab69f605",
+        "Windows core.autocrlf=true and WSL core.autocrlf=input fresh clones passed release integrity",
+        "Rollback reference 84786f43b2a1c4f74a48402a2e2b73725a60428f is ancestor of release commit"
+      ],
+      "decisions": [
+        "Publish only after 154 staged manifest blobs and Windows/WSL fresh-clone integrity pass."
+      ],
+      "blockers": [],
+      "created_at": "2026-12-23T03:56:27+00:00",
+      "updated_at": "2026-12-23T04:07:47+00:00",
+      "revision": 2,
+      "history": [
+        {
+          "revision": 1,
+          "status": "todo",
+          "timestamp": "2026-12-23T03:56:27+00:00",
+          "summary": "Task created"
+        },
+        {
+          "revision": 2,
+          "status": "done",
+          "timestamp": "2026-12-23T04:07:47+00:00",
+          "summary": "Task updated"
+        }
+      ]
+    },
+    {
+      "task_id": "vidsoft-sr01-native-core-recovery",
+      "project_id": "fa4c4f0e-0ecc-468d-904a-e5ebc274ecee",
+      "title": "Implementing SR-01 native visual core candidate",
+      "goal": "Implement a corrective VIDSOFT SR-01 candidate with native-first routing, one authoritative scene state, procedural moving environment rendering, preserved canonical optics and MP4 delivery, while leaving v1.1.0 Stable unchanged.",
+      "status": "done",
+      "responsible_session_id": "be5742f8-098a-4d14-85aa-3d4d6fcbd2df",
+      "acceptance_criteria": [
+        "Stable v1.1.0 source remains unchanged",
+        "Native execution and routing do not import, probe, or invoke Blender",
+        "Explicit Blender provider remains available and native missing capability blocks without fallback",
+        "One original 1920x1080 30 FPS 3-second optical MP4 proof decodes and contains dynamic frames",
+        "Relevant candidate regression tests pass and report documents limits"
+      ],
+      "changed_files": [
+        "candidates\\sr01\\vidsoft\\core\\routing.py",
+        "candidates\\sr01\\vidsoft\\core\\native_provider.py",
+        "candidates\\sr01\\vidsoft\\core\\native_scene.py",
+        "candidates\\sr01\\vidsoft\\SKILL.md",
+        "candidates\\sr01\\VIDSOFT_SR01_NATIVE_PREVIEW.mp4",
+        "candidates\\sr01\\TSA_VIDSOFT_SR01_NATIVE_CORE_REPORT.md"
+      ],
+      "validation_evidence": [
+        "167 candidate tests PASS; candidate manifest 159/159 PASS; canonical Stable manifest 154/154 PASS.",
+        "One 1920x1080 30 FPS 90-frame H.264 proof decoded; 90 unique frames; subprocess trace shows ffmpeg x2, ffprobe x1, Blender x0."
+      ],
+      "decisions": [
+        "Implement native-first provider and proof only in an isolated candidate; retain canonical optics, Stable bytes, explicit Blender route, and existing Blender-specific PEO logic.",
+        "Native VIDSOFT is the candidate default; unsupported native requests block and Blender requires explicit selection.",
+        "Canonical Stable 1.1.0, optical reference, and existing Blender PEO reuse sources remain unchanged."
+      ],
+      "blockers": [
+        "Blender executable unavailable on this host; explicit Blender runtime NOT_TESTED, though provider source and mocked explicit routing remain intact.",
+        "R1.19/R2.3 source archives are absent; report lists source and evidence needed for exact historical reuse.",
+        "Native scene reopen/incremental frame-cache execution is not proven; existing PEO-02/03 cache behavior remains preserved in the explicit Blender provider."
+      ],
+      "created_at": "2026-12-23T06:52:37+00:00",
+      "updated_at": "2026-12-23T07:06:03+00:00",
+      "revision": 3,
+      "history": [
+        {
+          "revision": 1,
+          "status": "todo",
+          "timestamp": "2026-12-23T06:52:37+00:00",
+          "summary": "Task created"
+        },
+        {
+          "revision": 2,
+          "status": "in_progress",
+          "timestamp": "2026-12-23T06:53:20+00:00",
+          "summary": "Task updated"
+        },
+        {
+          "revision": 3,
+          "status": "done",
+          "timestamp": "2026-12-23T07:06:03+00:00",
+          "summary": "Task updated"
+        }
+      ]
+    },
+    {
+      "task_id": "vidsoft-sr02-historical-core-recovery",
+      "project_id": "fa4c4f0e-0ecc-468d-904a-e5ebc274ecee",
+      "title": "Recovering VIDSOFT historical core evidence",
+      "goal": "Safely inventory and extract the supplied R1.19/R2.3 archives, compare reusable algorithms with Stable and SR-01, and document an independently routable provider architecture without code changes or renders.",
+      "status": "done",
+      "responsible_session_id": "eca85be2-2c8a-469e-a294-03ab76bf06cf",
+      "acceptance_criteria": [
+        "Both supplied archives pass ZIP CRC and safe-path checks and are extracted in candidates/sr02/historical",
+        "Source inventory and hashes are recorded; reusable algorithms are separated from scene-specific assets",
+        "Canonical optics are compared without changing the identity; fast optical options are assessed for compatibility only",
+        "Architecture report covers provider boundaries, SR-03 scope, risks and evidence limitations; no render or Stable/SR-01 edits"
+      ],
+      "changed_files": [
+        "candidates\\sr02\\TSA_VIDSOFT_SR02_ARCHITECTURE_REPORT.md",
+        "candidates\\sr02\\historical\\source_inventory.json"
+      ],
+      "validation_evidence": [
+        "Both ZIPs passed CRC and safe-path checks; all 26 extracted/copied files matched inventory and archive hashes.",
+        "R1.19/R2.3 optics hashes match Stable and SR-01 reference; no runtime source execution or rendering performed.",
+        "Report section check passed; Stable and SR-01 sources not modified; candidate artifacts remain ignored by candidates/ rule."
+      ],
+      "decisions": [
+        "Treat historical files as evidence, not production templates; preserve Stable/SR-01 and do source-only analysis without rendering.",
+        "Archive source is recoverable as bounded algorithms, not as a scene-independent engine; retain canonical optics and treat fast optics as unpromoted. Provider structure and SR-03 remain proposed pending user acceptance."
+      ],
+      "blockers": [],
+      "created_at": "2026-12-23T07:17:43+00:00",
+      "updated_at": "2026-12-23T07:20:59+00:00",
+      "revision": 3,
+      "history": [
+        {
+          "revision": 1,
+          "status": "todo",
+          "timestamp": "2026-12-23T07:17:43+00:00",
+          "summary": "Task created"
+        },
+        {
+          "revision": 2,
+          "status": "in_progress",
+          "timestamp": "2026-12-23T07:17:43+00:00",
+          "summary": "Task updated"
+        },
+        {
+          "revision": 3,
+          "status": "done",
+          "timestamp": "2026-12-23T07:20:59+00:00",
+          "summary": "Task updated"
+        }
+      ]
+    },
+    {
+      "task_id": "vidsoft-sr03-independent-native-provider",
+      "project_id": "fa4c4f0e-0ecc-468d-904a-e5ebc274ecee",
+      "title": "Implementing independent VIDSOFT native provider",
+      "goal": "Deliver an isolated, project-local discoverable native provider using SR-01 and recovered R1.19 algorithms with shared VIDSOFT identity, receipts, optics and delivery; validate lifecycle, determinism, motion, reuse, update safety, unsupported blocking, regressions and a short MP4 proof.",
+      "status": "done",
+      "responsible_session_id": "4b3f15de-5a46-4cc3-92fa-86a9f6b8e84c",
+      "acceptance_criteria": [
+        "Candidate provider package and project-local skill are independently executable/discoverable without Blender, browser or HTML",
+        "Scene lifecycle supports CREATE OPEN INSPECT REUSE UPDATE EVALUATE RENDER EXPORT; persistent compiled scene/assets are reused across frames",
+        "Two distinct configurable environments use shared mask-water, seeded particle, layer and absolute-time algorithms; SR-01 native object/camera capability retained; R2.3 organic deformation remains unpromoted",
+        "Canonical VIDSOFT optics, scene identity digest, frame receipts and FFmpeg delivery are reused from shared core without a second registry",
+        "Targeted tests, existing regression, actual short proof and representative frames pass; record timing/process/artifact evidence; do not modify Stable/SR-01/SR-02"
+      ],
+      "changed_files": [
+        ".github\\skills\\vidsoftnative\\SKILL.md",
+        "candidates\\sr03\\vidsoftnative\\contracts.py",
+        "candidates\\sr03\\vidsoftnative\\scene.py",
+        "candidates\\sr03\\vidsoftnative\\lifecycle.py",
+        "candidates\\sr03\\vidsoftnative\\cli.py",
+        "candidates\\sr03\\vidsoftnative\\provider.json",
+        "candidates\\sr03\\examples\\cove.json",
+        "candidates\\sr03\\examples\\marsh.json",
+        "candidates\\sr03\\tests\\test_native_provider.py",
+        "candidates\\sr03\\TSA_VIDSOFT_SR03_NATIVE_PROVIDER_REPORT.md"
+      ],
+      "validation_evidence": [
+        "Candidate lifecycle suite: 6 tests PASS.",
+        "VIDSOFT Stable regression suite: 161 tests PASS.",
+        "Copilot discovered enabled vidsoftnative project skill from project root and isolated candidate root.",
+        "Two H.264 proof MP4s decoded and independently probed; partial resume and exact-repeat receipts verified.",
+        "Eight Shared Core files byte-identical; optics SHA-256 78278d01bfe229be7ba3c3452dc47b32f1a52d01247ce3349a668cd93e4f14de.",
+        "Blender process count zero before/after; bpy and Blender scene identity module absent from native import graph.",
+        "No Stable/SR-01/SR-02 files changed; no commit or push."
+      ],
+      "decisions": [
+        "Mode 3. Keep all provider runtime in candidates/sr03; add only the exact requested project-local skill discovery facade. Reuse source-hash, digest, frame-receipt, optics and encoder code from a byte-verified Stable snapshot; no fast optics, Blender, HTML or silent fallback.",
+        "Native execution stays inside candidates\\sr03; /vidsoft remains visual authority and Stable routing is not modified.",
+        "Use the byte-verified Shared Core digest, frame receipts, dynamics, canonical optics, and FFmpeg delivery; do not import Blender scene identity in native runtime.",
+        "Treat organic_deformation as candidate-only; block unsupported capabilities instead of falling back."
+      ],
+      "blockers": [],
+      "created_at": "2026-12-23T07:31:33+00:00",
+      "updated_at": "2026-12-23T07:47:05+00:00",
+      "revision": 3,
+      "history": [
+        {
+          "revision": 1,
+          "status": "todo",
+          "timestamp": "2026-12-23T07:31:33+00:00",
+          "summary": "Task created"
+        },
+        {
+          "revision": 2,
+          "status": "in_progress",
+          "timestamp": "2026-12-23T07:31:34+00:00",
+          "summary": "Task updated"
+        },
+        {
+          "revision": 3,
+          "status": "done",
+          "timestamp": "2026-12-23T07:47:05+00:00",
+          "summary": "Task updated"
+        }
+      ]
+    },
+    {
+      "task_id": "vidsoft-sr03b-native-visual-fidelity",
+      "project_id": "fa4c4f0e-0ecc-468d-904a-e5ebc274ecee",
+      "title": "Restoring native visual fidelity",
+      "goal": "Extend SR-03 native composition and motion with recovered historical algorithms and deliver a new 1296x1368, 30 FPS, 3-second optical proof without modifying Stable or SR-03.",
+      "status": "in_progress",
+      "responsible_session_id": "698e6423-9767-4af4-af9d-7d32898147ad",
+      "acceptance_criteria": [
+        "Locate and inspect all three protected historical MP4 references and relevant source/assets; use them only for comparison.",
+        "Create isolated candidates\\sr03b using SR-03 persistence, receipts, deterministic evaluation, cache and resume; no Stable/SR-03 changes.",
+        "Support high-resolution raster layers, external RGBA objects, depth/occlusion/parallax, masks, transforms, lighting and atmospheric composition.",
+        "Recover source-supported R1.19/R2.3 motion algorithms without hardcoded scene layouts; preserve canonical optics byte-identically.",
+        "Produce independent new 1296x1368, 30 FPS, 3-second proof, representative stills and historical comparison sheet; validate requested properties.",
+        "Run targeted and applicable regressions; persist report and baseline lock; stop before SR-04 pending user visual acceptance"
+      ],
+      "changed_files": [],
+      "validation_evidence": [
+        "TSA Mode 3 context prepared; protected references probed and full-decoded; visual contact sheets inspected; worktree pre-existing SR-03 changes recorded and will be preserved."
+      ],
+      "decisions": [
+        "REUSE: seed candidates/sr03b from the SR-03 native provider and copied Shared Core; preserve CREATE/OPEN/INSPECT/REUSE/UPDATE/EVALUATE/RENDER/EXPORT, revisions, receipts, cache/resume, and canonical optics without Stable or SR-03 edits.",
+        "EXTEND: add generic raster layer fitting/masks, RGBA sprite transforms and depth ordering, layer lighting/atmosphere, plus parameterized R1.19 water/particle and R2.3 organic-deformation algorithms; no historical coordinates or assets are mandatory provider defaults.",
+        "BUILD: author a distinct, locally generated red-rock canyon river scene; use only the three supplied MP4s and extracted frames as comparison evidence, never as new output or scene sources.",
+        "Reference filenames without the requested (1) suffix were found under Downloads\\New folder; full decode succeeded at 1296x1368, 30 FPS. Preserve actual path/hash provenance and do not claim exact suffixed copies were verified."
+      ],
+      "blockers": [],
+      "created_at": "2026-12-23T08:23:12+00:00",
+      "updated_at": "2026-12-23T08:26:29+00:00",
+      "revision": 2,
+      "history": [
+        {
+          "revision": 1,
+          "status": "todo",
+          "timestamp": "2026-12-23T08:23:12+00:00",
+          "summary": "Task created"
+        },
+        {
+          "revision": 2,
+          "status": "in_progress",
+          "timestamp": "2026-12-23T08:26:29+00:00",
           "summary": "Task updated"
         }
       ]
