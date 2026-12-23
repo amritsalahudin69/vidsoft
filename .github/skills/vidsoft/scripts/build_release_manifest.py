@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Build the deterministic VIDSOFT 1.0.0 package manifest."""
+"""Build the deterministic VIDSOFT 1.1.0 package manifest."""
 
 import argparse
 import hashlib
 import json
 from pathlib import Path
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 STATUS = "STABLE"
 MANIFEST_NAME = "manifest.json"
 

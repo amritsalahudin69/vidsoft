@@ -1,10 +1,19 @@
 import bpy,math
 from mathutils import Vector
+def set_camera(camera):
+    s=bpy.context.scene
+    c=s.camera
+    if c is None:
+        bpy.ops.object.camera_add(location=camera["position"])
+        c=bpy.context.object
+        s.camera=c
+    c.location=camera["position"]
+    c.rotation_euler=(Vector(camera["target"])-c.location).to_track_quat("-Z","Y").to_euler()
+    c.data.lens=camera["lens"];c.data.clip_end=250
+    return c
 def apply(camera,size,time):
     s=bpy.context.scene
-    bpy.ops.object.camera_add(location=camera["position"]);c=bpy.context.object
-    c.rotation_euler=(Vector(camera["target"])-c.location).to_track_quat("-Z","Y").to_euler()
-    c.data.lens=camera["lens"];c.data.clip_end=250;s.camera=c
+    set_camera(camera)
     world=bpy.data.worlds.new("procedural atmosphere");world.use_nodes=True;s.world=world
     n=world.node_tree.nodes;l=world.node_tree.links
     sky=n.new("ShaderNodeTexSky")

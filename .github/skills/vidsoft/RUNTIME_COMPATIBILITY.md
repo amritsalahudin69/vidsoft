@@ -1,5 +1,11 @@
 # Runtime compatibility
 
+## VIDSOFT 1.1.0 bounded reuse
+
+Blender **5.2.0 LTS**, build `fbe6228777e7`, was verified for PEO-03/PEO-04 scene reuse, bounded vegetation-wind motion, frame receipts and exact-repeat cache reuse at 128x128 / 6 frames / 12 FPS.
+
+Blender **5.2.2 LTS** compatibility for the new reuse/resume capability remains **NOT_TESTED**. The v1.0.0 5.2.2 compatibility claim is preserved and does not certify the new PEO-03/PEO-04 code.
+
 ## Verified Blender runtime
 
 Only Blender **5.2.2 LTS**, build `d13f752e3b9c`, was exercised for this candidate. This is the only runtime version documented as verified. Blender 4.x, 5.0/5.1, 5.3+, 6.x and other builds are unverified, regardless of earlier historical tests.

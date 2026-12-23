@@ -1,12 +1,12 @@
 # VIDSOFT
 
-**VIDSOFT v1.0.0 Stable**
+**VIDSOFT v1.1.0 Stable**
 
 ### Modular Cinematic Visual Engine for AI Agents
 
 VIDSOFT maps approved visual intent to bounded procedural environments and its distinctive luminous dot-matrix optical treatment. It is a modular visual engine, not a film orchestrator.
 
-![VIDSOFT 1.0.0 Stable](https://img.shields.io/badge/VIDSOFT-1.0.0%20Stable-24364b)
+![VIDSOFT 1.1.0 Stable](https://img.shields.io/badge/VIDSOFT-1.1.0%20Stable-24364b)
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB)
 ![Blender 5.2.2 verified](https://img.shields.io/badge/Blender-5.2.2%20verified-E87D0D)
 ![Release integrity verified](https://img.shields.io/badge/release-integrity%20verified-2E8B57)
@@ -104,11 +104,11 @@ VIDSOFT is intended as a complete project-local skill directory. Do not copy onl
 
 ### Windows PowerShell
 
-From the project root, after obtaining `VIDSOFT_v1.0.0.zip`:
+From the project root, after obtaining `VIDSOFT_v1.1.0.zip`:
 
 ```powershell
 New-Item -ItemType Directory -Force .github\skills | Out-Null
-Expand-Archive -LiteralPath .\VIDSOFT_v1.0.0.zip -DestinationPath .\.github\skills
+Expand-Archive -LiteralPath .\VIDSOFT_v1.1.0.zip -DestinationPath .\.github\skills
 python -m pip install -r .github\skills\vidsoft\requirements.txt
 copilot skill list --json
 ```
@@ -117,7 +117,7 @@ copilot skill list --json
 
 ```bash
 mkdir -p .github/skills
-unzip VIDSOFT_v1.0.0.zip -d .github/skills
+unzip VIDSOFT_v1.1.0.zip -d .github/skills
 python3 -m pip install -r .github/skills/vidsoft/requirements.txt
 copilot skill list --json
 ```
@@ -180,7 +180,7 @@ VIDSOFT does not claim an automatic prose-to-scene compiler. See [environment in
 
 ## Validation and evidence
 
-- Release status: **VIDSOFT 1.0.0 Stable**.
+- Release status: **VIDSOFT 1.1.0 Stable**.
 - Stable ZIP SHA-256: `37c4af6fa52d5a5f29c823fd7e8b9cd1a07641af7f48e76f9a1a72c48d947b30`.
 - Release integrity: recorded PASS for the 147-file POSIX-path ZIP; manifest checker reported 146 hashed files, exact inventory, 32 Markdown files checked, and zero issues.
 - Native Copilot project-local discovery: recorded PASS in the active repository; an isolated temporary extraction was inconsistent, so no standalone extraction-discovery claim is made.
@@ -206,7 +206,7 @@ The accepted VE8.3 video is referenced in [RELEASE_VALIDATION.md](.github/skills
 |---|---|
 | Visual foundation and modular visual engine | Completed |
 | Bounded TSAVSkill visual handoff | Completed within verified scope |
-| VIDSOFT 1.0.0 Stable release | Completed |
+| VIDSOFT 1.1.0 Stable release | Completed |
 | Character engine integration and shared spatial runtime | Planned |
 | Additional visual providers | Future exploration |
 

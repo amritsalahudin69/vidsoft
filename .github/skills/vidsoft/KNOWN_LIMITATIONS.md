@@ -1,7 +1,8 @@
 # Known limitations
 
-- **Release status:** VIDSOFT 1.0.0 is Stable. This promotion did not expand the bounded runtime capability or establish general production readiness.
-- **Blender versions:** only Blender 5.2.2 LTS is verified. All other versions are unverified.
+- **Release status:** VIDSOFT 1.1.0 is Stable. PEO-04 reuse/resume scope is limited and does not certify general motion reuse or production-scale performance.
+- **Blender versions:** Blender 5.2.2 remains the only verified v1.0.0 runtime. Blender 5.2.0 was additionally verified for bounded PEO-04 reuse/resume; 5.2.2 compatibility for the new capability is NOT_TESTED.
+- **Benchmark evidence:** peak RSS, general token savings, statistical performance and full production workloads remain unverified.
 - **AGY:** native skill discovery, its configured project-local path and reload/list commands were not tested. See `INSTALL.md`; no AGY pass is claimed.
 - **Host integrity:** the tested TSAVSkill 2.0.0 Stable host had matching pinned routing contracts but a full manifest result of `FAIL_LINE_ENDINGS`: five known CRLF-only mismatches among 39 files. This is not a full host-package integrity pass.
 - **Visual scope:** only the registered Blender provider and bounded environment profiles/effect combinations are available. No arbitrary environment synthesis, physically based fluid simulation, unlimited weather duration, or cross-profile guarantees.

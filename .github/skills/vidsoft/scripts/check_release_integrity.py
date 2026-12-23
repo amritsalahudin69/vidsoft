@@ -9,7 +9,7 @@ import sys
 from pathlib import Path, PurePosixPath
 from urllib.parse import unquote, urlsplit
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 STATUS = "STABLE"
 MANIFEST_NAME = "manifest.json"
 REQUIRED_FILES = (
@@ -30,6 +30,14 @@ REQUIRED_FILES = (
     "runtime/optics_reference.py",
     "subskills/vidsoft-blender/SKILL.md",
     "scripts/build_release_manifest.py",
+    "core/execute_motion.py",
+    "core/incremental_motion.py",
+    "core/scene_identity.py",
+    "subskills/vidsoft-blender/render_motion_reuse.py",
+    "subskills/vidsoft-blender/scene_lifecycle.py",
+    "subskills/vidsoft-blender/scene_signature.py",
+    "tests/test_incremental_motion.py",
+    "tests/test_scene_identity.py",
 )
 LINK_PATTERN = re.compile(r"!?\[[^\]]*\]\((<[^>]+>|[^)\s]+)(?:\s+[^)]*)?\)")
 

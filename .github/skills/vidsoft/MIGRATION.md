@@ -1,11 +1,11 @@
-# Migration to VIDSOFT 1.0.0 Stable
+# Migration to VIDSOFT 1.1.0 Stable
 
 This is a project-local migration from the earlier VIDSOFT VE7 / VE8.2 candidate layout. It does not migrate or modify TSAVSkill, Blender, production projects or user-authored Story Bibles.
 
 ## Safe replacement
 
 1. Preserve the existing skill directory and any local changes. Do not overwrite an unknown or dirty skill copy.
-2. Extract `VIDSOFT_v1.0.0.zip` into a temporary directory and run `scripts/check_release_integrity.py`.
+2. Extract `VIDSOFT_v1.1.0.zip` into a temporary directory and run `scripts/check_release_integrity.py`.
 3. Review the release notes and compare any local customizations against this package. The release keeps the VE8.2 Blender compatibility runtime and changes release documentation/metadata plus integrity tooling.
 4. Install the complete `vidsoft` directory at the host's documented project-local skill path. For Copilot, this is `.github/skills/vidsoft`; see `INSTALL.md`.
 5. Reload or reopen the host, verify native discovery, then run existing planner/tests against fresh output paths.

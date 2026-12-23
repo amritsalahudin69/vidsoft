@@ -12,7 +12,12 @@ from native.materials import material
 config_path,destination=sys.argv[sys.argv.index("--")+1:]
 job=json.loads(Path(config_path).read_text(encoding="utf-8"))
 recipe=job["recipe"]; timing,effects=validate(job["timing"],job["effects"])
-out=Path(destination).resolve();out.mkdir(parents=True,exist_ok=False)
+out=Path(destination).resolve()
+if job.get("_peo03_request"):
+    from render_motion_reuse import execute as execute_reuse
+    execute_reuse(job["_peo03_request"])
+    raise SystemExit(0)
+out.mkdir(parents=True,exist_ok=False)
 frames=out/"frames";frames.mkdir()
 # Execute unchanged VE3.3 native builder, then animate actual scene; intermediate still stays temporary.
 # river is a separate child-native profile, preserving all legacy still construction.

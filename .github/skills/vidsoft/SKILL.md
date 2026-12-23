@@ -37,3 +37,19 @@ This supersedes VE6A's RC1-only host gate. Both audited TSAVSkill 2.0.0-rc.1 and
 
 ## VE7 active amendment — visual shots from Story Bible
 Use the user-facing Story Bible/brief as truth. Agent maps each delegated visual shot into v2 handoff described in contracts/tsavskill-visual-handoff.md, with exact Bible digest, shot identity and host-owned half-open frame interval; pass --bible when planning/executing. Do not force users to author JSON. Record authority accurately and block unsupported requirements. Weather:auto uses existing semantic resolution; explicit weather and user requirements override defaults. Preserve camera and requested delivery. examples/ve7 demonstrates two separately rendered shots and example host-side hard-cut assembly; not an automatic Story Bible parser, native skill invocation, shared timeline runtime or replacement for scene-production/execution. Character deferred.
+
+## PEO-03 PEO-04 candidate motion reuse
+The isolated PEO-03/PEO-04 candidate routes the bounded autumn-coast `vegetation_wind` video case through `core.execute_motion.py` rather than the legacy full-construction-only entrypoint.
+
+Use an existing compatible PEO-02 scene record and the existing native `.blend`:
+
+```text
+python -m core.execute_motion JOB.json OUTPUT --scene-record SCENE_RECORD --blender BLENDER [--frame-start N] [--frame-end N] [--resume]
+```
+
+Rules:
+- Compatible reuse opens the existing `.blend`; it does not require CREATE-style geometry reconstruction.
+- The provider writes a bounded motion revision and does not reconstruct geometry.
+- Frame receipts are authoritative cache evidence; missing, stale or corrupt frames are rerendered.
+- The complete 1..N sequence is validated before existing FFmpeg/FFprobe delivery is invoked.
+- Only the verified autumn-coast vegetation-wind capability is in scope.

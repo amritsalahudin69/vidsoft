@@ -1,4 +1,14 @@
-# Release validation record — 1.0.0 Stable
+# Release validation record — VIDSOFT 1.1.0 Stable
+
+## PEO-05 — VIDSOFT 1.1.0 Stable reconciliation
+
+- Accepted PEO-04 package SHA-256: `62ec2e5933f816afcbe36c4d098857d0cd4ed6148c0083914b74061671d01cf5`.
+- Reconciliation found exactly seven changed existing files and eight new candidate payload files. No baseline file was missing.
+- PEO-04 runtime bytes were preserved; only release metadata and manifest tooling were promoted.
+- Blender 5.2.0 LTS was verified for bounded scene reuse, 128x128 / 6-frame vegetation-wind motion, partial rendering, resume and exact-repeat cache reuse.
+- Blender 5.2.2 compatibility for the new reuse/resume capability is NOT_TESTED.
+- PEO-04 independent validation: 161 tests passed; 6/6 raw frames matched across full, reuse, partial/resume and exact-repeat workloads; exact repeat produced 6 cache hits and zero Blender render processes.
+- Final release promotion does not claim full production performance, peak RSS, general motion reuse or human visual acceptance.
 
 ## VE9B Stable promotion
 

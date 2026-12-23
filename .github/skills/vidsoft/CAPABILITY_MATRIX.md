@@ -1,10 +1,12 @@
-# Capability matrix — VIDSOFT 1.0.0 Stable
+# Capability matrix — VIDSOFT 1.1.0 Stable
 
 The provider registry (`core/providers.json`) and active contracts define routing scope. Evidence below records what was actually observed; a declared capability is not automatically a production certification.
 
 | Capability | Scope / status | Evidence |
 |---|---|---|
 | Native procedural environment and editable Blender source | Blender provider only; bounded coast, alpine and river profiles | Declared in `core/providers.json`; editable `.blend` sources delivered in VE8.2 and VE8.3 |
+| Persistent native `.blend` identity and camera-only reuse | Bounded PEO-02/PEO-03 candidate, Blender 5.2.0 verified | PEO-04 128x128 reuse evidence; geometry construction bypassed |
+| Motion frame range, resume and receipt cache | Vegetation-wind autumn coast only; Blender 5.2.0 verified | PEO-04 6-frame partial/resume/exact-repeat proof |
 | VIDSOFT optical trademark and continuous MP4 adapter | Parent-owned delivery route | VE8.3 final video decoded and inspected; 72 unique frames |
 | Coast autumn rain and environment motion | Bounded candidate effect combination | VE8.3 rainy coast shot rendered; rain objects changed locations between sampled frames |
 | Winter coast snowfall | Declared bounded route | Earlier candidate evidence exists; not re-rendered or re-certified for this release |

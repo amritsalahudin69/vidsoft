@@ -1,4 +1,4 @@
-# Install VIDSOFT 1.0.0 Stable
+# Install VIDSOFT 1.1.0 Stable
 
 This is a project-local skill package. Keep the complete `vidsoft` directory together; do not copy only `SKILL.md`. No global installation is required or included.
 
@@ -8,7 +8,7 @@ From the project root, extract the release ZIP into `.github/skills`. The ZIP co
 
 ```powershell
 New-Item -ItemType Directory -Force .github\skills | Out-Null
-Expand-Archive -LiteralPath .\VIDSOFT_v1.0.0.zip -DestinationPath .\.github\skills
+Expand-Archive -LiteralPath .\VIDSOFT_v1.1.0.zip -DestinationPath .\.github\skills
 copilot skill list --json
 ```
 
@@ -18,7 +18,7 @@ WSL/Linux equivalent:
 
 ```bash
 mkdir -p .github/skills
-unzip VIDSOFT_v1.0.0.zip -d .github/skills
+unzip VIDSOFT_v1.1.0.zip -d .github/skills
 copilot skill list --json
 ```
 

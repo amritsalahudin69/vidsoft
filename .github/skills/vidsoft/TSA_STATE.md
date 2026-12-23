@@ -1,4 +1,15 @@
-# TSA state — VIDSOFT 1.0.0 Stable
+# TSA state — VIDSOFT 1.1.0 Stable
+
+## PEO-05 current release
+
+- Release: `1.1.0`, `STABLE`.
+- Baseline: immutable VIDSOFT `1.0.0` release retained as rollback.
+- Accepted PEO-04 package: SHA-256 `62ec2e5933f816afcbe36c4d098857d0cd4ed6148c0083914b74061671d01cf5`.
+- Reconciliation: seven changed existing source files and eight new PEO payload files; no baseline file missing.
+- Verified runtime: Blender 5.2.0 LTS for bounded `.blend` reuse, vegetation-wind motion, frame receipts, resume and exact repeat.
+- Blender 5.2.2 reuse/resume compatibility remains NOT_TESTED.
+- PEO-04 independent suite: 161 tests PASS.
+- No commit, push, Stable prior modification rollback, new provider or production rerender was performed.
 
 ## Current release — VE9B / VIDSOFT 1.0.0 Stable
 

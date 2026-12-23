@@ -1,10 +1,11 @@
-# VIDSOFT 1.0.0 Stable
+# VIDSOFT 1.1.0 Stable
 
-VIDSOFT is a visual engine skill with a Blender subordinate provider and a parent-owned optical delivery path. Stable promotion preserves the authenticated RC1 runtime and contracts and reuses the recorded VE8.3 evidence; no new production render was run.
+VIDSOFT is a visual engine skill with a Blender subordinate provider and a parent-owned optical delivery path. Stable 1.1.0 preserves the authenticated RC1 runtime and contracts, the VE8.3 evidence and adds bounded PEO-03/PEO-04 scene reuse, frame receipts and resume.
 
 ## Status and boundaries
 
-- Blender 5.2.2 LTS is the only runtime version verified for this release. Other versions are unverified.
+- Blender 5.2.2 LTS remains verified for the v1.0.0 runtime. Blender 5.2.0 LTS was separately verified for bounded PEO-04 reuse/resume at 128x128 / 6 frames / 12 FPS. Blender 5.2.2 compatibility for reuse/resume is NOT_TESTED.
+- PEO-04 exact repeat used 6 valid receipts, reported 6 cache hits and launched no Blender render process.
 - Blender is the only registered visual provider. Capability selection is bounded by `core/providers.json` and the contracts in `contracts/`.
 - `/scene-production` retains production orchestration, camera, timeline and lifecycle authority. VIDSOFT owns visual intent, supported environment construction and its optical identity.
 - The VE8.3 evidence proves a six-second, 72-frame 384x288 video at 12 FPS with a hard cut between the coast and river-valley shots. User visual acceptance is recorded; this bounded proof does not certify general production readiness or photographic parity.

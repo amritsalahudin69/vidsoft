@@ -1,4 +1,5 @@
 # TSA knowledge — VE7
+- PEO-05: preserve PEO-02 scene identity and PEO-03 frame receipts as bounded 1.1.0 Stable capabilities. A 5.2.0 PEO-04 proof does not promote 5.2.2 reuse/resume compatibility. Benchmark one bounded 128x128 6-frame workload only; do not generalize speed or memory claims.
 - Parent VIDSOFT maps visual intent into visual requirements; scene-production remains production orchestration authority.
 - Blender-specific bpy imports belong exclusively inside Blender child native construction. Pure Python parent planner uses registry, capability requirements and child's pure Python recipe validator.
 - An output .blend is generated source, not prerequisite. Reuse existing assets only when scope supports it.
