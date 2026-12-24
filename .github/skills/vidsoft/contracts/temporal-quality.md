@@ -1,4 +1,0 @@
-# VE4D reconstruction — optional temporal quality
-VE4C is the last archived verified baseline. Previous VE4D source and media were lost when temporary workspace was cleared before packaging. This reconstruction is from implementation record, not byte-identical verified VE4D. Prior 96-frame experiment is historical observation, not shipped evidence.
- 
-`quality: stable_preview` is opt-in, video only. Legacy remains default. Native rainfall/snowfall cycle positions use deterministic staggered offsets and smooth fade to zero at cycle boundaries. This hides abrupt wrap, not physical particles or indefinite weather certification. Per-frame edge-preserving RGB spatial filter before optical encoding retains raw frames. No temporal blending; no claims of zero flicker, perfect aesthetics, or noise-free video. Original optical module and encoder unchanged. Test coverage here includes lifecycle endpoints and filtering; full reconstructed rain render still NOT_TESTED.

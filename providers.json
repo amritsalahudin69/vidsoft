@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "authority": "vidsoft",
+  "selection": "native-only",
+  "fallback": "none",
+  "providers": [
+    {
+      "id": "vidsoft-native",
+      "status": "stable",
+      "version": "2.0.0",
+      "priority": 1,
+      "entrypoint": "python -m vidsoftnative",
+      "shared_core": [
+        "vidsoft/core",
+        "vidsoft/runtime"
+      ],
+      "capabilities": [
+        "native_layered_scene",
+        "high_resolution_raster_layers",
+        "external_rgba_objects",
+        "layered_compositing",
+        "layer_lighting",
+        "atmospheric_depth",
+        "mask_driven_water",
+        "seeded_falling_particles",
+        "absolute_time_evaluation",
+        "camera_parallax",
+        "independent_object_motion",
+        "historical_water_dynamics",
+        "shared_wind_field",
+        "water_travelling_waves",
+        "fog_advection",
+        "frame_receipts",
+        "canonical_luminous_dot_optics",
+        "continuous_mp4_export"
+      ],
+      "runtime_dependencies": {
+        "python": ">=3.10",
+        "python_packages": [
+          "numpy>=1.24",
+          "Pillow>=10"
+        ],
+        "executables_for_mp4": [
+          "ffmpeg",
+          "ffprobe"
+        ],
+        "forbidden_runtime_dependencies": [
+          "Blender",
+          "bpy",
+          "browser",
+          "HTML"
+        ]
+      }
+    }
+  ]
+}

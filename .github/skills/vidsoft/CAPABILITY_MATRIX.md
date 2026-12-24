@@ -1,21 +1,25 @@
-# Capability matrix — VIDSOFT 1.1.0 Stable
+# VIDSOFT 2.0.0 capability matrix
 
-The provider registry (`core/providers.json`) and active contracts define routing scope. Evidence below records what was actually observed; a declared capability is not automatically a production certification.
+The canonical provider registry is `providers.json`. The native provider
+metadata file references that registry and intentionally does not duplicate
+the capability list.
 
-| Capability | Scope / status | Evidence |
+| Capability | v2.0.0 status | Scope / evidence |
 |---|---|---|
-| Native procedural environment and editable Blender source | Blender provider only; bounded coast, alpine and river profiles | Declared in `core/providers.json`; editable `.blend` sources delivered in VE8.2 and VE8.3 |
-| Persistent native `.blend` identity and camera-only reuse | Bounded PEO-02/PEO-03 candidate, Blender 5.2.0 verified | PEO-04 128x128 reuse evidence; geometry construction bypassed |
-| Motion frame range, resume and receipt cache | Vegetation-wind autumn coast only; Blender 5.2.0 verified | PEO-04 6-frame partial/resume/exact-repeat proof |
-| VIDSOFT optical trademark and continuous MP4 adapter | Parent-owned delivery route | VE8.3 final video decoded and inspected; 72 unique frames |
-| Coast autumn rain and environment motion | Bounded candidate effect combination | VE8.3 rainy coast shot rendered; rain objects changed locations between sampled frames |
-| Winter coast snowfall | Declared bounded route | Earlier candidate evidence exists; not re-rendered or re-certified for this release |
-| River flow | Summer/autumn river route, subject to `contracts/water-daylight.md` | VE8.3 summer river shot rendered; streak motion readback recorded |
-| Afternoon-to-golden-hour river transition | Bounded summer/autumn river route | VE8.3 scene/delivery evidence; not a geographical astronomy model |
-| `stable_preview` quality profile | Opt-in spatial processing only | Candidate tests and VE8.3 run; no temporal denoising or anti-flicker certification |
-| Blender 5.2.2 LTS sky/compositor/animation compatibility | Verified on exact local Blender 5.2.2 build only | VE8.2 probes and renders, then VE8.3 renders |
-| Copilot project-local discovery | Verified in isolated VE8.3 workspace | `copilot skill list --json` found enabled `vidsoft` and `scene-production`; release ZIP smoke discovery is separately recorded in the VE9A report |
-| AGY native discovery | Not verified | No tested AGY path or discovery result |
-| Character motion, interactive camera, shared spatial runtime, production orchestration, camera timeline, audio/subtitle mux | Unbound / blocked | Explicitly listed as unbound in `core/providers.json` and enforced by the handoff contract |
+| Native layered scene and high-resolution raster layers | Implemented | Independent SR-07A package; reusable environment/object layers. |
+| External RGBA objects, masks and layered compositing | Implemented | Bundled native scene lifecycle and bounded example. |
+| Layer lighting and atmospheric depth | Implemented | Raster/2.5D composition; not a general volumetric renderer. |
+| Mask-driven water and historical water motion | Implemented | Mathematical visual motion, not hydrodynamics. |
+| Shared wind field and falling-leaf response | Implemented | Absolute-time deterministic evaluation. |
+| Travelling water waves and fog advection | Implemented | Integrated through normal `OPEN`, evaluate and render lifecycle. |
+| Camera parallax and independent object motion | Implemented | Caller-authored constraints remain authoritative. |
+| Frame receipts, cache, resume and continuous MP4 export | Implemented | Existing Shared Core and canonical optical delivery path. |
+| Canonical luminous-dot optics | Protected / unchanged | `vidsoft/runtime/optics_reference.py`; byte identity preserved. |
+| Rainfall and snowfall | Fixture-only | Not registered for normal production routing. |
+| Vegetation response beyond tested leaf motion | NOT_TESTED | No broader visual capability claim. |
+| Blender provider | DEFERRED | SR-05 candidate retained separately; not present in this route. |
+| TSAVSkill / EXVIDSkill runtime interoperability | NOT_TESTED | Contracts/runtime ownership remain external. |
 
-Dimensions, FPS, shot intervals and camera are production-owned inputs, not VIDSOFT defaults. Effects are finite procedural approximations, not fluid simulation or unlimited scene generation. The registry remains unchanged from VE8.2.
+`organic_deformation`, rainfall and snowfall are not v2.0.0 registered
+production capabilities. Unsupported requests return `BLOCKED`; there is no
+provider fallback.

@@ -1,7 +1,0 @@
-{
-  "reference": "VIDSOFT_R4_5.zip:VIDSOFT/runtime/optics.py",
-  "sha256": "78278d01bfe229be7ba3c3452dc47b32f1a52d01247ce3349a668cd93e4f14de",
-  "contracts": "exvidskill-main.zip",
-  "scene_production": "https://raw.githubusercontent.com/amritsalahudin69/tsavskill/main/.github/skills/scene-production/SKILL.md",
-  "status": "candidate; no integrated film or character certification"
-}

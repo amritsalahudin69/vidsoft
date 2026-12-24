@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "scene_id": "alpine-lakeside-morning",
+  "requires": [
+    "native_layered_scene",
+    "high_resolution_raster_layers",
+    "external_rgba_objects",
+    "layered_compositing",
+    "layer_lighting",
+    "atmospheric_depth",
+    "mask_driven_water",
+    "seeded_falling_particles",
+    "absolute_time_evaluation",
+    "camera_parallax",
+    "independent_object_motion",
+    "historical_water_dynamics",
+    "shared_wind_field",
+    "water_travelling_waves",
+    "fog_advection",
+    "frame_receipts",
+    "canonical_luminous_dot_optics",
+    "continuous_mp4_export"
+  ],
+  "environment": {
+    "environment_kind": "alpine_lakeside_morning",
+    "size": [1296, 1368],
+    "seed": 241224,
+    "background": {
+      "rgb": [24, 34, 48],
+      "asset_path": null
+    },
+    "layers": [
+      {
+        "id": "mountain_village",
+        "order": 0,
+        "parallax": 0.025,
+        "asset_path": "assets/lake-background.png",
+        "asset_fit": "stretch",
+        "shapes": [],
+        "blend_mode": "normal",
+        "lighting": {
+          "exposure": 1.03,
+          "tint": [255, 246, 232],
+          "key_light": {
+            "position": [0.74, 0.2],
+            "color": [255, 198, 139],
+            "intensity": 0.09,
+            "radius": 0.38
+          }
+        },
+        "atmosphere": {
+          "color": [220, 207, 190],
+          "density": 0.055,
+          "falloff": [0.24, 0.54]
+        }
+      },
+      {
+        "id": "lake_surface",
+        "order": 1,
+        "parallax": 0.06,
+        "asset_path": "assets/lake-background.png",
+        "asset_fit": "stretch",
+        "mask": {
+          "asset_path": "assets/lake-mask.png",
+          "fit": "stretch"
+        },
+        "shapes": [],
+        "blend_mode": "normal",
+        "lighting": {
+          "exposure": 1.02,
+          "tint": [241, 247, 252]
+        }
+      },
+      {
+        "id": "morning_mist",
+        "order": 2,
+        "parallax": 0.11,
+        "asset_path": "assets/mist-field.png",
+        "asset_fit": "stretch",
+        "shapes": [],
+        "blend_mode": "screen",
+        "lighting": {
+          "exposure": 1.0,
+          "tint": [255, 250, 239]
+        }
+      }
+    ],
+    "water": {
+      "layer_id": "lake_surface",
+      "algorithm": "r119",
+      "mask": {
+        "asset_path": "assets/lake-mask.png",
+        "fit": "stretch"
+      }
+    },
+    "particles": {
+      "count": 24,
+      "seed": 20913,
+      "spawn_region": [0.84, 0.3, 0.98, 0.46],
+      "size_px": 8.0,
+      "sprite_asset_path": "assets/leaf-sprite.png",
+      "color": [255, 255, 255, 255]
+    },
+    "objects": [
+      {
+        "id": "morning-boat",
+        "kind": "sprite",
+        "layer_id": "lake_surface",
+        "size_px": 310,
+        "asset_path": "assets/boat-cutout.png",
+        "pivot": [0.5, 0.52],
+        "depth_order": 5,
+        "rotation_degrees": 0.0
+      },
+      {
+        "id": "mist-ribbon-west",
+        "kind": "sprite",
+        "layer_id": "morning_mist",
+        "size_px": 280,
+        "asset_path": "assets/fog-wisp.png",
+        "pivot": [0.5, 0.5],
+        "depth_order": 0,
+        "rotation_degrees": 0.0
+      },
+      {
+        "id": "mist-ribbon-center",
+        "kind": "sprite",
+        "layer_id": "morning_mist",
+        "size_px": 310,
+        "asset_path": "assets/fog-wisp.png",
+        "pivot": [0.5, 0.5],
+        "depth_order": 1,
+        "rotation_degrees": 0.0
+      },
+      {
+        "id": "mist-ribbon-east",
+        "kind": "sprite",
+        "layer_id": "morning_mist",
+        "size_px": 245,
+        "asset_path": "assets/fog-wisp.png",
+        "pivot": [0.5, 0.5],
+        "depth_order": 2,
+        "rotation_degrees": 0.0
+      }
+    ]
+  },
+  "motion": {
+    "water": {
+      "amplitude_px": 2.6,
+      "frequency_hz": 0.48
+    },
+    "particles": {
+      "terminal_velocity_px_s": 18.0,
+      "tau_seconds": 0.72,
+      "wind_px_s": -17.0,
+      "sway_px": 13.0
+    },
+    "camera": {
+      "amplitude_px": 1.6,
+      "period_seconds": 9.0
+    },
+    "objects": [
+      {
+        "id": "morning-boat",
+        "position": [0.18, 0.76],
+        "velocity_px_s": [225.0, -0.5],
+        "amplitude_px": 5.0,
+        "frequency_hz": 0.42,
+        "phase": 0.4,
+        "rotation_amplitude_degrees": 1.2,
+        "scale_amplitude": 0.008
+      },
+      {
+        "id": "mist-ribbon-west",
+        "position": [0.18, 0.39],
+        "velocity_px_s": [14.0, 1.2],
+        "amplitude_px": 14.0,
+        "frequency_hz": 0.13,
+        "phase": 0.2,
+        "rotation_amplitude_degrees": 1.0,
+        "scale_amplitude": 0.025
+      },
+      {
+        "id": "mist-ribbon-center",
+        "position": [0.48, 0.45],
+        "velocity_px_s": [-8.0, -0.4],
+        "amplitude_px": 12.0,
+        "frequency_hz": 0.1,
+        "phase": 2.1,
+        "rotation_amplitude_degrees": 0.8,
+        "scale_amplitude": 0.02
+      },
+      {
+        "id": "mist-ribbon-east",
+        "position": [0.79, 0.52],
+        "velocity_px_s": [-11.0, 1.0],
+        "amplitude_px": 10.0,
+        "frequency_hz": 0.12,
+        "phase": 1.4,
+        "rotation_amplitude_degrees": 0.9,
+        "scale_amplitude": 0.02
+      }
+    ],
+    "environmental_dynamics": {
+      "schema_version": 1,
+      "wind": {
+        "speed_px_s": 18.0,
+        "direction": [-0.95, 0.31],
+        "gust_fraction": 0.18,
+        "gust_hz": 0.28,
+        "phase_rad": 0.35,
+        "spatial_wavelength_px": 900.0
+      },
+      "water": {
+        "enabled": true,
+        "depth": 0.74,
+        "wave": {
+          "direction": [0.93, 0.36],
+          "amplitude_px": 4.8,
+          "wavelength_px": 220.0,
+          "frequency_hz": 0.46,
+          "phase_rad": 0.2,
+          "secondary_ratio": 0.24
+        }
+      },
+      "fog": {
+        "enabled": true,
+        "layer_id": "morning_mist",
+        "layer_response": 0.22,
+        "object_responses": {
+          "mist-ribbon-west": 0.9,
+          "mist-ribbon-center": 0.67,
+          "mist-ribbon-east": 0.48
+        }
+      },
+      "particle_kind": "falling_leaves",
+      "particle_response": 0.72,
+      "particle_sway_scale": 0.48
+    }
+  },
+  "timeline": {
+    "fps": 30,
+    "frames": 90
+  },
+  "output": {
+    "optical_mode": "trademark",
+    "pitch": 4
+  }
+}
