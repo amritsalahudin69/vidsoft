@@ -1,0 +1,426 @@
+{
+  "name": "Alpine refuge \u2014 original procedural 3D",
+  "seed": 198,
+  "duration": 5,
+  "fps": 30,
+  "camera": [
+    {
+      "time": 0,
+      "position": [
+        7,
+        3.2,
+        -14.5
+      ],
+      "target": [
+        -2.8,
+        5.4,
+        18
+      ],
+      "fov": 49
+    },
+    {
+      "time": 5,
+      "position": [
+        5.2,
+        3.0,
+        -13.2
+      ],
+      "target": [
+        -3.1,
+        5.1,
+        18
+      ],
+      "fov": 48
+    }
+  ],
+  "sun": {
+    "direction": [
+      -0.38,
+      0.32,
+      -0.85
+    ],
+    "color": [
+      2.5,
+      1.88,
+      1.19
+    ]
+  },
+  "atmosphere": {
+    "density": 0.0045,
+    "color": [
+      0.18,
+      0.27,
+      0.39
+    ],
+    "sky_scale": 1
+  },
+  "water": {
+    "level": 0,
+    "material": "water"
+  },
+  "materials": {
+    "terrain": {
+      "color": [
+        0.21,
+        0.25,
+        0.1
+      ],
+      "kind": 1
+    },
+    "water": {
+      "color": [
+        0.009,
+        0.036,
+        0.04
+      ],
+      "kind": 4,
+      "roughness": 0.12
+    },
+    "bark": {
+      "color": [
+        0.18,
+        0.08,
+        0.033
+      ],
+      "kind": 2
+    },
+    "pine0": {
+      "color": [
+        0.012,
+        0.05,
+        0.023
+      ],
+      "kind": 3
+    },
+    "pine1": {
+      "color": [
+        0.024,
+        0.08,
+        0.035
+      ],
+      "kind": 3
+    },
+    "pine2": {
+      "color": [
+        0.033,
+        0.1,
+        0.043
+      ],
+      "kind": 3
+    },
+    "wood": {
+      "color": [
+        0.24,
+        0.095,
+        0.025
+      ],
+      "kind": 2
+    },
+    "roof": {
+      "color": [
+        0.1,
+        0.13,
+        0.14
+      ],
+      "kind": 5
+    },
+    "roof_seam": {
+      "color": [
+        0.045,
+        0.055,
+        0.06
+      ],
+      "kind": 5
+    },
+    "stone": {
+      "color": [
+        0.33,
+        0.3,
+        0.25
+      ],
+      "kind": 7
+    },
+    "trim": {
+      "color": [
+        0.62,
+        0.42,
+        0.22
+      ],
+      "kind": 2
+    },
+    "trim_dark": {
+      "color": [
+        0.08,
+        0.042,
+        0.022
+      ],
+      "kind": 2
+    },
+    "door": {
+      "color": [
+        0.15,
+        0.075,
+        0.033
+      ],
+      "kind": 2
+    },
+    "window": {
+      "color": [
+        0.46,
+        0.25,
+        0.08
+      ],
+      "kind": 6,
+      "emission": 0.45,
+      "metallic": 0.33,
+      "roughness": 0.23
+    },
+    "brass": {
+      "color": [
+        0.72,
+        0.45,
+        0.13
+      ],
+      "metallic": 0.6,
+      "roughness": 0.24
+    },
+    "boat": {
+      "color": [
+        0.22,
+        0.065,
+        0.022
+      ],
+      "kind": 2
+    },
+    "grass0": {
+      "color": [
+        0.046,
+        0.1,
+        0.019
+      ],
+      "kind": 3
+    },
+    "grass1": {
+      "color": [
+        0.075,
+        0.135,
+        0.024
+      ],
+      "kind": 3
+    },
+    "grass2": {
+      "color": [
+        0.11,
+        0.16,
+        0.031
+      ],
+      "kind": 3
+    }
+  },
+  "objects": [
+    {
+      "id": "mountain-range",
+      "type": "terrain",
+      "material": "terrain",
+      "bounds": [
+        -125,
+        125,
+        42,
+        180
+      ],
+      "resolution": [
+        160,
+        108
+      ],
+      "base": -1.7,
+      "detail": 3.1,
+      "seed": 7,
+      "peaks": [
+        [
+          -76,
+          101,
+          39,
+          26
+        ],
+        [
+          -40,
+          99,
+          32,
+          32
+        ],
+        [
+          -15,
+          133,
+          39,
+          34
+        ],
+        [
+          13,
+          106,
+          34,
+          25
+        ],
+        [
+          42,
+          93,
+          30,
+          30
+        ],
+        [
+          72,
+          129,
+          41,
+          36
+        ],
+        [
+          110,
+          97,
+          40,
+          26
+        ]
+      ]
+    },
+    {
+      "id": "headland",
+      "type": "terrain",
+      "material": "terrain",
+      "bounds": [
+        -33,
+        17,
+        -5,
+        37
+      ],
+      "resolution": [
+        160,
+        128
+      ],
+      "base": -0.65,
+      "detail": 0.5,
+      "seed": 4,
+      "islands": [
+        [
+          -9,
+          6,
+          8.3,
+          8.4,
+          3.25
+        ],
+        [
+          -20,
+          15,
+          17,
+          13,
+          5
+        ],
+        [
+          -23,
+          29,
+          18,
+          12,
+          4.8
+        ]
+      ]
+    },
+    {
+      "type": "forest",
+      "terrain": "headland",
+      "bounds": [
+        -26,
+        -0.1,
+        -2,
+        31
+      ],
+      "count": 78,
+      "height": [
+        2.6,
+        6.6
+      ],
+      "exclude": [
+        [
+          -7.8,
+          5.3,
+          4.0
+        ],
+        [
+          -3.8,
+          2.2,
+          2.8
+        ]
+      ],
+      "min_height": 0.6,
+      "wind": 0.019
+    },
+    {
+      "type": "forest",
+      "terrain": "mountain-range",
+      "bounds": [
+        -80,
+        80,
+        51,
+        85
+      ],
+      "count": 42,
+      "height": [
+        2.3,
+        5.6
+      ],
+      "min_height": 0.5,
+      "max_height": 11,
+      "wind": 0.012
+    },
+    {
+      "type": "groundcover",
+      "terrain": "headland",
+      "bounds": [
+        -15,
+        1,
+        -3,
+        18
+      ],
+      "count": 16000,
+      "exclude": [
+        [
+          -7.8,
+          5.3,
+          3.5
+        ]
+      ]
+    },
+    {
+      "type": "cabin",
+      "position": [
+        -7.8,
+        2.35,
+        5.5
+      ],
+      "size": [
+        4.5,
+        2.6,
+        3.4
+      ],
+      "ridge": 1.65
+    },
+    {
+      "type": "pier",
+      "position": [
+        -2.9,
+        0.32,
+        -1.2
+      ],
+      "width": 1.1,
+      "length": 4.9
+    },
+    {
+      "type": "boat",
+      "position": [
+        0.2,
+        0.08,
+        0.0
+      ],
+      "size": [
+        1.0,
+        2.8
+      ]
+    }
+  ]
+}

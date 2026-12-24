@@ -1,0 +1,2 @@
+96d1cc0153811938f6444e89b1b9203a338e96c203663aaf167a306d6ff36174  engine/renderer.cpp
+fda739677b8b80a3309ef3c8244a2104aa1cbf1da03ecdd0df3a68791b3d0e7d  bin/vidsoft-renderer-linux-x86_64

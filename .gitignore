@@ -1,5 +1,4 @@
-# Python-generated caches are not part of the VIDSOFT release package.
+.build/
+.venv/
 __pycache__/
-*.py[cod]
-candidates/
-verify-extraction/
+output/

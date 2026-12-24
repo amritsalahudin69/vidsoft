@@ -1,0 +1,232 @@
+{
+  "name": "Abyssal Garden \u2014 native volumetric study",
+  "seed": 41,
+  "duration": 4,
+  "fps": 30,
+  "medium": "underwater",
+  "camera": [
+    {
+      "time": 0,
+      "position": [
+        0,
+        0,
+        -12
+      ],
+      "target": [
+        0,
+        -0.4,
+        4
+      ],
+      "fov": 48
+    },
+    {
+      "time": 4,
+      "position": [
+        -0.8,
+        0.2,
+        -11
+      ],
+      "target": [
+        0,
+        -0.4,
+        4
+      ],
+      "fov": 47
+    }
+  ],
+  "sun": {
+    "direction": [
+      -0.35,
+      0.88,
+      0.23
+    ],
+    "color": [
+      0.63,
+      1.8,
+      2.1
+    ]
+  },
+  "atmosphere": {
+    "density": 0.046,
+    "color": [
+      0.0025,
+      0.018,
+      0.035
+    ],
+    "sky_scale": 1
+  },
+  "materials": {
+    "bell": {
+      "color": [
+        0.045,
+        0.33,
+        0.6
+      ],
+      "emission": 0.42,
+      "kind": 9,
+      "roughness": 0.2
+    },
+    "vein": {
+      "color": [
+        0.09,
+        0.38,
+        0.54
+      ],
+      "emission": 0.35,
+      "kind": 0,
+      "roughness": 0.26
+    },
+    "rim": {
+      "color": [
+        0.29,
+        0.055,
+        0.35
+      ],
+      "emission": 0.75,
+      "kind": 0,
+      "roughness": 0.35
+    },
+    "tentacle": {
+      "color": [
+        0.07,
+        0.28,
+        0.42
+      ],
+      "emission": 0.38,
+      "kind": 0,
+      "roughness": 0.3
+    },
+    "particle": {
+      "color": [
+        0.2,
+        0.49,
+        0.55
+      ],
+      "emission": 0.34
+    },
+    "stone": {
+      "color": [
+        0.06,
+        0.11,
+        0.15
+      ],
+      "kind": 7
+    },
+    "terrain": {
+      "color": [
+        0.05,
+        0.08,
+        0.12
+      ],
+      "kind": 7
+    }
+  },
+  "objects": [
+    {
+      "type": "terrain",
+      "id": "seabed",
+      "material": "terrain",
+      "bounds": [
+        -50,
+        50,
+        -20,
+        80
+      ],
+      "resolution": [
+        90,
+        90
+      ],
+      "base": -8.0,
+      "detail": 2.4,
+      "peaks": [
+        [
+          -20,
+          18,
+          9,
+          6
+        ],
+        [
+          7,
+          40,
+          17,
+          5
+        ],
+        [
+          21,
+          12,
+          9,
+          7
+        ]
+      ]
+    },
+    {
+      "type": "jellyfish",
+      "position": [
+        -1.6,
+        1.8,
+        1.2
+      ],
+      "radius": 1.83,
+      "pulse": 0.47,
+      "frequency": 1.8
+    },
+    {
+      "type": "jellyfish",
+      "position": [
+        3.4,
+        1.1,
+        7.4
+      ],
+      "radius": 1.16,
+      "phase": 2.2,
+      "frequency": 1.5
+    },
+    {
+      "type": "jellyfish",
+      "position": [
+        -5.2,
+        2.6,
+        15.5
+      ],
+      "radius": 1.25,
+      "phase": 1.1
+    },
+    {
+      "type": "jellyfish",
+      "position": [
+        5.6,
+        3.6,
+        22
+      ],
+      "radius": 0.82,
+      "phase": 3.3
+    },
+    {
+      "type": "jellyfish",
+      "position": [
+        0.2,
+        4.8,
+        26
+      ],
+      "radius": 0.8,
+      "phase": 1.8
+    },
+    {
+      "type": "particles",
+      "bounds": [
+        -18,
+        -7,
+        -7,
+        18,
+        10,
+        45
+      ],
+      "count": 450,
+      "radius": [
+        0.008,
+        0.035
+      ],
+      "material": "particle"
+    }
+  ]
+}

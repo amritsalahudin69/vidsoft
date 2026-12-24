@@ -1,0 +1,31 @@
+{
+  "geometry_triangles": 465012,
+  "provider": "native-cpp",
+  "elapsed_seconds": 9.481,
+  "output_size": [
+    1280,
+    720
+  ],
+  "frames": [
+    0
+  ],
+  "modes": {
+    "dot": {
+      "native_sample_size": [
+        256,
+        144
+      ],
+      "rendered_frames": 1,
+      "cache_hits": 0,
+      "spec": {
+        "scene": "e23cee0384b8788ba1e75f77f18a34cdd0c6c054248f65d55136f2b98f137a69",
+        "renderer": "fda739677b8b80a3309ef3c8244a2104aa1cbf1da03ecdd0df3a68791b3d0e7d",
+        "width": 256,
+        "height": 144,
+        "fps": 30.0,
+        "spp": 5
+      }
+    }
+  },
+  "pitch": 5
+}
